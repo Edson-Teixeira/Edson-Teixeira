@@ -4,40 +4,42 @@ Atualmente, desenvolvo automações web para coleta de dados e otimização de p
 
 ### 🤖 Linguagens e Tecnologias
 
-<img align="left" alt="Edson-Python" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-<img align="left" alt="Edson-postgresql" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-<img align="left" alt="Edson-sqlite" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg">
-<img align="left" alt="Edson-tensorflow" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg">
-<img align="left" alt="Edson-pandas" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-<img align="left" alt="Edson-selenium" height="30" width="40" style="padding-right: 10px;" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg">
-<img align="left" alt="Edson-powerbi" height="30" width="40" style="padding-right: 10px;" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg">
-
-<br clear="left" />
+<p>
+  <img alt="Python" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />&nbsp;&nbsp;
+  <img alt="PostgreSQL" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />&nbsp;&nbsp;
+  <img alt="SQLite" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" />&nbsp;&nbsp;
+  <img alt="TensorFlow" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" />&nbsp;&nbsp;
+  <img alt="Pandas" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg" />&nbsp;&nbsp;
+  <img alt="Selenium" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" />&nbsp;&nbsp;
+  <img alt="Power BI" height="32" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
+</p>
 
 ---
 
 ### 📞 Contatos
 
-<a href="mailto:edsonjose057@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/edson-teixeira-191a19246/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<p>
+  <a href="mailto:edsonjose057@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/edson-teixeira-191a19246/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
 ### 📊 Estatísticas
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="160" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Edson-Teixeira&show_icons=true&theme=tokyonight&include_all_commits=true" 
+  <img
+    alt="GitHub Stats"
+    height="160"
+    src="https://github-readme-stats.vercel.app/api?username=Edson-Teixeira&show_icons=true&theme=tokyonight&include_all_commits=true"
   />
-
-  <img 
-    align="left" 
-    alt="GitHub Top Languages" 
-    height="160" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edson-Teixeira&theme=tokyonight&layout=compact&custom_title=Linguagens" 
+  <img
+    alt="GitHub Top Languages"
+    height="160"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edson-Teixeira&theme=tokyonight&layout=compact&custom_title=Linguagens"
   />
 </p>
