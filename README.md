@@ -5,13 +5,13 @@ Atualmente, desenvolvo automações web para coleta de dados e otimização de p
 ### 🤖 Linguagens e Tecnologias
 
 <p>
-  <img alt="Python" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />&nbsp;&nbsp;
-  <img alt="PostgreSQL" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />&nbsp;&nbsp;
-  <img alt="SQLite" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" />&nbsp;&nbsp;
-  <img alt="TensorFlow" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" />&nbsp;&nbsp;
-  <img alt="Pandas" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg" />&nbsp;&nbsp;
-  <img alt="Selenium" height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" />&nbsp;&nbsp;
-  <img alt="Power BI" height="32" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
 ---
@@ -33,13 +33,13 @@ Atualmente, desenvolvo automações web para coleta de dados e otimização de p
 
 <p>
   <img
-    alt="GitHub Stats"
+    alt="GitHub Streak"
     height="160"
-    src="https://github-readme-stats.vercel.app/api?username=Edson-Teixeira&show_icons=true&theme=tokyonight&include_all_commits=true"
+    src="https://streak-stats.demolab.com?user=Edson-Teixeira&theme=tokyonight&hide_border=true&locale=pt_BR"
   />
   <img
-    alt="GitHub Top Languages"
+    alt="GitHub Profile Stats"
     height="160"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edson-Teixeira&theme=tokyonight&layout=compact&custom_title=Linguagens"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Edson-Teixeira&theme=tokyonight"
   />
 </p>
